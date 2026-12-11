@@ -15,7 +15,7 @@ python3 app.py                 # open http://localhost:8000
 python3 -m unittest discover -s tests -v   # run the test suite
 ```
 
-Deployed URL: **TO ADD after you deploy (see section 11)**
+Deployed URL: https://smart-roster-management-p5cp.onrender.com
 
 ---
 
