@@ -1,0 +1,616 @@
+{
+  "_comment": "Editable company data. Same shape as rostersys/sample_data.py. Edit and restart to apply.",
+  "pods": [
+    {
+      "id": "P1",
+      "name": "Pod Alpha",
+      "lead": "E01"
+    },
+    {
+      "id": "P2",
+      "name": "Pod Beta",
+      "lead": "E15"
+    },
+    {
+      "id": "P3",
+      "name": "Pod Gamma",
+      "lead": "E16"
+    }
+  ],
+  "brands": [
+    {
+      "id": "LUM",
+      "name": "Lumora Skincare",
+      "pod": "P1",
+      "calendar": "SUN_HOL_OFF",
+      "processes": [
+        {
+          "code": "CS",
+          "min_staff": 1,
+          "weekday_min": {
+            "5": 2
+          }
+        },
+        {
+          "code": "NDR",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "BNB",
+      "name": "Brew & Bean Coffee",
+      "pod": "P1",
+      "calendar": "365",
+      "processes": [
+        {
+          "code": "CS",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "SNP",
+      "name": "Snackfield Pantry",
+      "pod": "P1",
+      "calendar": "SUN_HOL_OFF",
+      "processes": [
+        {
+          "code": "ACC",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "UTH",
+      "name": "Urban Threads",
+      "pod": "P2",
+      "calendar": "SUN_HOL_OFF",
+      "processes": [
+        {
+          "code": "CS",
+          "min_staff": 1
+        },
+        {
+          "code": "RET",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "HMK",
+      "name": "HomeKraft Decor",
+      "pod": "P2",
+      "calendar": "DAILY_NO_HOL",
+      "processes": [
+        {
+          "code": "CS",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "NRG",
+      "name": "Nourish Ghee",
+      "pod": "P2",
+      "calendar": "SUN_HOL_OFF",
+      "processes": [
+        {
+          "code": "NDR",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "ZST",
+      "name": "Zest Kitchen Essentials",
+      "pod": "P3",
+      "calendar": "SUN_HOL_OFF",
+      "processes": [
+        {
+          "code": "CS",
+          "min_staff": 1
+        },
+        {
+          "code": "NDR",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "BLM",
+      "name": "Bloom Candles",
+      "pod": "P3",
+      "calendar": "DAILY_NO_HOL",
+      "processes": [
+        {
+          "code": "RET",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "FNS",
+      "name": "FitNest Supplements",
+      "pod": "P2",
+      "calendar": "DAILY_NO_HOL",
+      "processes": [
+        {
+          "code": "CS",
+          "min_staff": 1
+        },
+        {
+          "code": "ACC",
+          "min_staff": 1
+        }
+      ]
+    },
+    {
+      "id": "OKL",
+      "name": "Oakline Furniture",
+      "pod": "P3",
+      "calendar": "SUN_HOL_OFF",
+      "processes": [
+        {
+          "code": "CS",
+          "min_staff": 1,
+          "calendar": "365"
+        },
+        {
+          "code": "ACC",
+          "min_staff": 1
+        },
+        {
+          "code": "NDR",
+          "min_staff": 1,
+          "calendar": "DAILY_NO_HOL"
+        }
+      ]
+    }
+  ],
+  "holidays": {
+    "2026-12-25": "Christmas Day",
+    "2027-01-26": "Republic Day"
+  },
+  "employees": [
+    {
+      "id": "E01",
+      "name": "Riya Sharma",
+      "pod": "P1",
+      "skills": [],
+      "pool": [],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E15",
+      "name": "Kunal Desai",
+      "pod": "P2",
+      "skills": [],
+      "pool": [],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E16",
+      "name": "Neha Iyer",
+      "pod": "P3",
+      "skills": [],
+      "pool": [],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E02",
+      "name": "Aarav Mehta",
+      "pod": "P1",
+      "skills": [
+        "LUM:CS",
+        "LUM:NDR"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E03",
+      "name": "Diya Kulkarni",
+      "pod": "P1",
+      "skills": [
+        "BNB:CS"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 2,
+      "absences": {}
+    },
+    {
+      "id": "E04",
+      "name": "Rohan Joshi",
+      "pod": "P1",
+      "skills": [
+        "SNP:ACC"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E05",
+      "name": "Ishita Patil",
+      "pod": "P2",
+      "skills": [
+        "UTH:CS",
+        "UTH:RET"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {
+        "2027-01-12": "LEAVE",
+        "2027-01-13": "LEAVE"
+      }
+    },
+    {
+      "id": "E06",
+      "name": "Vikram Nair",
+      "pod": "P2",
+      "skills": [
+        "HMK:CS"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E07",
+      "name": "Sneha Rao",
+      "pod": "P2",
+      "skills": [
+        "NRG:NDR"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E08",
+      "name": "Karan Singh",
+      "pod": "P2",
+      "skills": [
+        "FNS:CS"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E09",
+      "name": "Pooja Gaikwad",
+      "pod": "P2",
+      "skills": [
+        "FNS:ACC"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 5,
+      "absences": {
+        "2027-01-08": "LEAVE",
+        "2027-01-09": "LEAVE"
+      }
+    },
+    {
+      "id": "E10",
+      "name": "Aditya Pawar",
+      "pod": "P3",
+      "skills": [
+        "ZST:CS",
+        "ZST:NDR"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E11",
+      "name": "Meera Shetty",
+      "pod": "P3",
+      "skills": [
+        "BLM:RET"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E12",
+      "name": "Tanvi Bhosale",
+      "pod": "P3",
+      "skills": [
+        "OKL:CS"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 0,
+      "absences": {}
+    },
+    {
+      "id": "E13",
+      "name": "Siddharth Kadam",
+      "pod": "P3",
+      "skills": [
+        "OKL:ACC"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 1,
+      "absences": {}
+    },
+    {
+      "id": "E14",
+      "name": "Anjali Thakur",
+      "pod": "P3",
+      "skills": [
+        "OKL:NDR"
+      ],
+      "pool": [],
+      "can_backup": false,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E17",
+      "name": "Harsh Vora",
+      "pod": "P1",
+      "skills": [],
+      "pool": [
+        "CS"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E18",
+      "name": "Nisha Chavan",
+      "pod": "P1",
+      "skills": [],
+      "pool": [
+        "CS",
+        "ACC"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E19",
+      "name": "Yash Tiwari",
+      "pod": "P1",
+      "skills": [],
+      "pool": [
+        "CS"
+      ],
+      "can_backup": true,
+      "pref_off": 3,
+      "absences": {}
+    },
+    {
+      "id": "E20",
+      "name": "Komal Jadhav",
+      "pod": "P1",
+      "skills": [],
+      "pool": [
+        "ACC"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E21",
+      "name": "Dev Malhotra",
+      "pod": "P1",
+      "skills": [],
+      "pool": [
+        "NDR",
+        "ACC"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {
+        "2027-01-14": "LEAVE"
+      }
+    },
+    {
+      "id": "E22",
+      "name": "Shreya Bane",
+      "pod": "P1",
+      "skills": [],
+      "pool": [
+        "NDR"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E23",
+      "name": "Omkar Salvi",
+      "pod": "P1",
+      "skills": [],
+      "pool": [
+        "CS",
+        "NDR"
+      ],
+      "can_backup": true,
+      "pref_off": 4,
+      "absences": {}
+    },
+    {
+      "id": "E24",
+      "name": "Gauri Naik",
+      "pod": "P1",
+      "skills": [],
+      "pool": [],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E25",
+      "name": "Arjun Pillai",
+      "pod": "P2",
+      "skills": [],
+      "pool": [
+        "CS"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {
+        "2027-01-20": "LEAVE"
+      }
+    },
+    {
+      "id": "E26",
+      "name": "Mansi Verma",
+      "pod": "P2",
+      "skills": [],
+      "pool": [
+        "RET",
+        "CS"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E27",
+      "name": "Tejas Ghanekar",
+      "pod": "P2",
+      "skills": [],
+      "pool": [
+        "ACC"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E28",
+      "name": "Ritika Oza",
+      "pod": "P2",
+      "skills": [],
+      "pool": [
+        "ACC",
+        "NDR"
+      ],
+      "can_backup": true,
+      "pref_off": 2,
+      "absences": {}
+    },
+    {
+      "id": "E29",
+      "name": "Sahil Bhatt",
+      "pod": "P2",
+      "skills": [],
+      "pool": [
+        "RET"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E30",
+      "name": "Pranav Sawant",
+      "pod": "P2",
+      "skills": [],
+      "pool": [
+        "CS"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E31",
+      "name": "Lata Mishra",
+      "pod": "P2",
+      "skills": [],
+      "pool": [],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E32",
+      "name": "Ajay Rane",
+      "pod": "P3",
+      "skills": [],
+      "pool": [
+        "CS"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E33",
+      "name": "Sonal Parab",
+      "pod": "P3",
+      "skills": [],
+      "pool": [
+        "NDR"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E34",
+      "name": "Ravi Deshmukh",
+      "pod": "P3",
+      "skills": [],
+      "pool": [
+        "RET",
+        "CS"
+      ],
+      "can_backup": true,
+      "pref_off": 5,
+      "absences": {}
+    },
+    {
+      "id": "E35",
+      "name": "Trupti Gokhale",
+      "pod": "P3",
+      "skills": [],
+      "pool": [
+        "ACC"
+      ],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    },
+    {
+      "id": "E36",
+      "name": "Nikhil Sable",
+      "pod": "P3",
+      "skills": [],
+      "pool": [],
+      "can_backup": true,
+      "pref_off": 6,
+      "absences": {}
+    }
+  ]
+}

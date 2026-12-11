@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: smart-roster
+    runtime: python
+    buildCommand: "echo no build step"
+    startCommand: "python app.py"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.3"
